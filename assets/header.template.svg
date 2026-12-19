@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220" role="img" aria-labelledby="t">
+  <title id="t">Eren Keskinoğlu, software developer. Rust, Python, C#, Flutter, C++.</title>
+  <defs>
+    <style>
+      {{FONT_FACES}}
+      .mono { font-family: "JBM", ui-monospace, "Cascadia Code", "SF Mono", Consolas, monospace; }
+      .prompt { font-size: 14px; fill: {{muted}}; }
+      .prompt .sigil { fill: {{pink}}; }
+      .name { font-size: 38px; font-weight: 700; fill: {{fg}}; letter-spacing: -0.5px; }
+      .role { font-size: 18px; fill: {{fg}}; opacity: 0.9; }
+      .stack { font-size: 14px; fill: {{muted}}; }
+      .stack .dot { fill: {{accent}}; }
+      .rule { stroke: {{accent}}; stroke-width: 2; stroke-linecap: round; }
+      .edge { fill: none; stroke: {{muted}}; stroke-width: 1.25; opacity: 0.55; }
+      .node { fill: {{bg}}; stroke: {{accent}}; stroke-width: 1.5; }
+      .node.hub { fill: {{accent}}; }
+      .signal { fill: {{cyan}}; }
+
+      /* entrance, plays once */
+      .rise { opacity: 0; animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
+      .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+      .draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw .9s cubic-bezier(.6,0,.2,1) forwards; }
+      .pop  { transform-box: fill-box; transform-origin: center; transform: scale(0); animation: pop .45s cubic-bezier(.3,1.4,.5,1) forwards; }
+      .caret { fill: {{accent}}; animation: blink 1s steps(1) .3s 3 forwards; }
+
+      .d0 { animation-delay: .1s; } .d1 { animation-delay: .35s; } .d2 { animation-delay: .47s; }
+      .d3 { animation-delay: .59s; } .d4 { animation-delay: .8s; }
+      .e1 { animation-delay: .9s; } .e2 { animation-delay: 1.1s; } .e3 { animation-delay: 1.3s; }
+      .e4 { animation-delay: 1.45s; } .e5 { animation-delay: 1.6s; }
+      .n1 { animation-delay: .9s; } .n2 { animation-delay: 1.25s; } .n3 { animation-delay: 1.5s; }
+      .n4 { animation-delay: 1.75s; } .n5 { animation-delay: 1.9s; }
+
+      @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+      @keyframes fade { to { opacity: 1; } }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @keyframes pop  { to { transform: scale(1); } }
+      @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } 100% { opacity: 1; } }
+
+      @media (prefers-reduced-motion: reduce) {
+        .rise, .fade, .draw, .pop, .caret { animation: none; stroke-dashoffset: 0; transform: none; }
+        .rise, .fade { opacity: 1; }
+        .signal { display: none; }
+      }
+    </style>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="{{muted}}" stroke-width=".6"/>
+    </pattern>
+    <linearGradient id="fadeLR" x1="0" x2="1">
+      <stop offset=".35" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="{{grid_opacity}}"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="800" height="220" fill="url(#fadeLR)"/></mask>
+    <clipPath id="card"><rect width="800" height="220" rx="12"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="800" height="220" fill="{{bg}}"/>
+    <rect width="800" height="220" fill="url(#grid)" mask="url(#gridMask)"/>
+  </g>
+
+  <g class="mono">
+    <text x="48" y="62" class="prompt fade d0"><tspan class="sigil">~/</tspan>raijumounun</text>
+    <rect x="163" y="50" width="8" height="15" class="caret"/>
+    <text x="46" y="114" class="name rise d1">Eren Keskinoğlu</text>
+    <path d="M48 132H112" pathLength="1" class="rule draw d4"/>
+    <text x="48" y="164" class="role rise d2">Software Developer</text>
+    <text x="48" y="190" class="stack rise d3">Rust <tspan class="dot">·</tspan> Python <tspan class="dot">·</tspan> C# <tspan class="dot">·</tspan> Flutter <tspan class="dot">·</tspan> C++</text>
+  </g>
+
+  <g>
+    <path id="route" d="M560 150L622 82L690 132L742 64" fill="none" stroke="none"/>
+    <path d="M560 150L622 82" pathLength="1" class="edge draw e1"/>
+    <path d="M622 82L690 132" pathLength="1" class="edge draw e2"/>
+    <path d="M690 132L742 64" pathLength="1" class="edge draw e3"/>
+    <path d="M690 132L708 182" pathLength="1" class="edge draw e4"/>
+    <path d="M622 82L742 64" pathLength="1" class="edge draw e5" style="opacity:.25"/>
+
+    <circle cx="560" cy="150" r="5" class="node pop n1"/>
+    <circle cx="622" cy="82" r="6.5" class="node hub pop n2"/>
+    <circle cx="690" cy="132" r="5" class="node pop n3"/>
+    <circle cx="742" cy="64" r="5.5" class="node pop n4"/>
+    <circle cx="708" cy="182" r="4" class="node pop n5"/>
+
+    <circle r="2.6" class="signal" opacity="0">
+      <animateMotion dur="7s" begin="2.4s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.3;1" calcMode="linear">
+        <mpath href="#route"/>
+      </animateMotion>
+      <animate attributeName="opacity" dur="7s" begin="2.4s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.04;.27;.3;1"/>
+    </circle>
+  </g>
+</svg>

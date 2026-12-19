@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220" role="img" aria-labelledby="t">
+  <title id="t">Eren Keskinoğlu, software developer. Rust, Python, C#, Flutter, C++.</title>
+  <defs>
+    <style>
+      @font-face { font-family: "JBM"; font-weight: 400; src: url(data:font/woff2;base64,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) format("woff2"); }
+      @font-face { font-family: "JBM"; font-weight: 700; src: url(data:font/woff2;base64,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) format("woff2"); }
+      .mono { font-family: "JBM", ui-monospace, "Cascadia Code", "SF Mono", Consolas, monospace; }
+      .prompt { font-size: 14px; fill: #6272a4; }
+      .prompt .sigil { fill: #ff79c6; }
+      .name { font-size: 38px; font-weight: 700; fill: #f8f8f2; letter-spacing: -0.5px; }
+      .role { font-size: 18px; fill: #f8f8f2; opacity: 0.9; }
+      .stack { font-size: 14px; fill: #6272a4; }
+      .stack .dot { fill: #bd93f9; }
+      .rule { stroke: #bd93f9; stroke-width: 2; stroke-linecap: round; }
+      .edge { fill: none; stroke: #6272a4; stroke-width: 1.25; opacity: 0.55; }
+      .node { fill: #282a36; stroke: #bd93f9; stroke-width: 1.5; }
+      .node.hub { fill: #bd93f9; }
+      .signal { fill: #8be9fd; }
+
+      /* entrance, plays once */
+      .rise { opacity: 0; animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
+      .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+      .draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw .9s cubic-bezier(.6,0,.2,1) forwards; }
+      .pop  { transform-box: fill-box; transform-origin: center; transform: scale(0); animation: pop .45s cubic-bezier(.3,1.4,.5,1) forwards; }
+      .caret { fill: #bd93f9; animation: blink 1s steps(1) .3s 3 forwards; }
+
+      .d0 { animation-delay: .1s; } .d1 { animation-delay: .35s; } .d2 { animation-delay: .47s; }
+      .d3 { animation-delay: .59s; } .d4 { animation-delay: .8s; }
+      .e1 { animation-delay: .9s; } .e2 { animation-delay: 1.1s; } .e3 { animation-delay: 1.3s; }
+      .e4 { animation-delay: 1.45s; } .e5 { animation-delay: 1.6s; }
+      .n1 { animation-delay: .9s; } .n2 { animation-delay: 1.25s; } .n3 { animation-delay: 1.5s; }
+      .n4 { animation-delay: 1.75s; } .n5 { animation-delay: 1.9s; }
+
+      @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+      @keyframes fade { to { opacity: 1; } }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @keyframes pop  { to { transform: scale(1); } }
+      @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } 100% { opacity: 1; } }
+
+      @media (prefers-reduced-motion: reduce) {
+        .rise, .fade, .draw, .pop, .caret { animation: none; stroke-dashoffset: 0; transform: none; }
+        .rise, .fade { opacity: 1; }
+        .signal { display: none; }
+      }
+    </style>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#6272a4" stroke-width=".6"/>
+    </pattern>
+    <linearGradient id="fadeLR" x1="0" x2="1">
+      <stop offset=".35" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".22"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="800" height="220" fill="url(#fadeLR)"/></mask>
+    <clipPath id="card"><rect width="800" height="220" rx="12"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="800" height="220" fill="#282a36"/>
+    <rect width="800" height="220" fill="url(#grid)" mask="url(#gridMask)"/>
+  </g>
+
+  <g class="mono">
+    <text x="48" y="62" class="prompt fade d0"><tspan class="sigil">~/</tspan>raijumounun</text>
+    <rect x="163" y="50" width="8" height="15" class="caret"/>
+    <text x="46" y="114" class="name rise d1">Eren Keskinoğlu</text>
+    <path d="M48 132H112" pathLength="1" class="rule draw d4"/>
+    <text x="48" y="164" class="role rise d2">Software Developer</text>
+    <text x="48" y="190" class="stack rise d3">Rust <tspan class="dot">·</tspan> Python <tspan class="dot">·</tspan> C# <tspan class="dot">·</tspan> Flutter <tspan class="dot">·</tspan> C++</text>
+  </g>
+
+  <g>
+    <path id="route" d="M560 150L622 82L690 132L742 64" fill="none" stroke="none"/>
+    <path d="M560 150L622 82" pathLength="1" class="edge draw e1"/>
+    <path d="M622 82L690 132" pathLength="1" class="edge draw e2"/>
+    <path d="M690 132L742 64" pathLength="1" class="edge draw e3"/>
+    <path d="M690 132L708 182" pathLength="1" class="edge draw e4"/>
+    <path d="M622 82L742 64" pathLength="1" class="edge draw e5" style="opacity:.25"/>
+
+    <circle cx="560" cy="150" r="5" class="node pop n1"/>
+    <circle cx="622" cy="82" r="6.5" class="node hub pop n2"/>
+    <circle cx="690" cy="132" r="5" class="node pop n3"/>
+    <circle cx="742" cy="64" r="5.5" class="node pop n4"/>
+    <circle cx="708" cy="182" r="4" class="node pop n5"/>
+
+    <circle r="2.6" class="signal" opacity="0">
+      <animateMotion dur="7s" begin="2.4s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.3;1" calcMode="linear">
+        <mpath href="#route"/>
+      </animateMotion>
+      <animate attributeName="opacity" dur="7s" begin="2.4s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.04;.27;.3;1"/>
+    </circle>
+  </g>
+</svg>
