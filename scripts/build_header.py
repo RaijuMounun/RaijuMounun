@@ -2,10 +2,12 @@
 
 GitHub shows README images through <img>, which cannot load web fonts, so the
 font is embedded: a subset of JetBrains Mono (SIL Open Font License 1.1) that
-holds only the glyphs the header uses, as base64 WOFF2.
+holds only the glyphs the header uses, as base64 WOFF2. The committed SVGs were
+built from the JetBrains Mono Nerd Font "Mono" build (same Latin glyphs as the
+upstream release, https://github.com/JetBrains/JetBrainsMono).
 
 Usage:
-    pip install fonttools brotli
+    pip install fonttools==4.69.1 brotli==1.2.1
     python scripts/build_header.py --regular <JetBrainsMono-Regular.ttf> --bold <JetBrainsMono-Bold.ttf>
 """
 
@@ -47,7 +49,7 @@ def woff2_subset(font_path: Path, chars: str) -> str:
     options = subset.Options()
     options.flavor = "woff2"
     options.layout_features = ["kern"]  # no ligatures: keeps "C++" and "//" as typed
-    options.name_IDs = []
+    options.name_IDs = [0, 13, 14]  # keep copyright, licence and licence URL (OFL 1.1)
     options.hinting = False
     subsetter = subset.Subsetter(options)
     subsetter.populate(text=chars)

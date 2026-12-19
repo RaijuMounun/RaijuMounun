@@ -7,7 +7,7 @@
       .prompt { font-size: 14px; fill: {{muted}}; }
       .prompt .sigil { fill: {{pink}}; }
       .name { font-size: 38px; font-weight: 700; fill: {{fg}}; letter-spacing: -0.5px; }
-      .role { font-size: 18px; fill: {{fg}}; opacity: 0.9; }
+      .role { font-size: 18px; fill: {{fg}}; }
       .stack { font-size: 14px; fill: {{muted}}; }
       .stack .dot { fill: {{accent}}; }
       .rule { stroke: {{accent}}; stroke-width: 2; stroke-linecap: round; }
@@ -21,7 +21,7 @@
       .fade { opacity: 0; animation: fade .6s ease-out forwards; }
       .draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw .9s cubic-bezier(.6,0,.2,1) forwards; }
       .pop  { transform-box: fill-box; transform-origin: center; transform: scale(0); animation: pop .45s cubic-bezier(.3,1.4,.5,1) forwards; }
-      .caret { fill: {{accent}}; animation: blink 1s steps(1) .3s 3 forwards; }
+      .caret { fill: {{accent}}; opacity: 0; animation: fade .3s ease-out .3s forwards, blink 1s steps(1) .6s 3 forwards; }
 
       .d0 { animation-delay: .1s; } .d1 { animation-delay: .35s; } .d2 { animation-delay: .47s; }
       .d3 { animation-delay: .59s; } .d4 { animation-delay: .8s; }
@@ -38,7 +38,7 @@
 
       @media (prefers-reduced-motion: reduce) {
         .rise, .fade, .draw, .pop, .caret { animation: none; stroke-dashoffset: 0; transform: none; }
-        .rise, .fade { opacity: 1; }
+        .rise, .fade, .caret { opacity: 1; }
         .signal { display: none; }
       }
     </style>
